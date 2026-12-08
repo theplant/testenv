@@ -59,7 +59,7 @@ func (b *Builder) SetUp() (*TestEnv, error) {
 	var closers []func() error
 	if b.dbEnable {
 		db, dbCloser, err := SetupDatabase(ctx,
-			cmp.Or(b.dbImage, "postgres:16.3-alpine"),
+			cmp.Or(b.dbImage, "postgres:17.4-alpine3.21"),
 			cmp.Or(b.dbUser, "test_user"),
 			cmp.Or(b.dbPass, "test_pass"),
 			cmp.Or(b.dbName, "test_db"),

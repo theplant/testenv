@@ -63,7 +63,7 @@ func TestSetupTestEnv(t *testing.T) {
 		t.Fatal(err)
 	}
 	t.Logf("current database version: %q", version)
-	assert.Contains(t, version, "PostgreSQL 16.3")
+	assert.Contains(t, version, "PostgreSQL 17.4")
 
 	{
 		cmd := env.Redis.Set(ctx, "test", "test", 0)

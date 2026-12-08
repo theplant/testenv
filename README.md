@@ -72,4 +72,4 @@ env, err := testenv.New().DBEnable(true).DBPort(5432).SetUp()
 
 ## Troubleshooting
 
-If you encounter this error: `Failed to get image auth for https://index.docker.io/v1/. Setting empty credentials for the image: postgres:16.3-alpine`, try `docker pull postgres:16.3-alpine` first.
+If you encounter this error: `Failed to get image auth for https://index.docker.io/v1/. Setting empty credentials for the image: postgres:17.4-alpine3.21`, try `docker pull postgres:17.4-alpine3.21` first.
